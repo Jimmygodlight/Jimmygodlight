@@ -1,12 +1,14 @@
 /**
- * Generates bespoke, theme-paired SVGs (dark & light) for Jimmy's GitHub profile:
- *   - assets/banners/hero-{dark,light}.svg
+ * Generates vibrant, theme-paired SVGs (dark & light) for Jimmy's GitHub profile
+ * using the "Aurora Horizon" design system:
  *   - assets/projects/git-detective-{dark,light}.svg
  *   - assets/projects/stockpulse-ai-{dark,light}.svg
- *   - assets/projects/ctn-agent-{dark,light}.svg
+ *   - assets/projects/cramcue-{dark,light}.svg
+ *   - assets/projects/chinese-history-animator-{dark,light}.svg
+ *   - assets/banners/footer-{dark,light}.svg
  *
  * Pure standard SVG 1.1 primitives (no foreignObject, no external font @imports)
- * with prefers-reduced-motion-safe CSS animations for native GitHub rendering.
+ * for crisp, reliable rendering across GitHub Desktop, Mobile, Light & Dark modes.
  */
 
 import fs from 'node:fs';
@@ -28,61 +30,31 @@ function escXml(str) {
 
 const THEMES = {
   dark: {
-    bgStart: '#0B1120',
-    bgMid: '#0F172A',
-    bgEnd: '#0B1325',
-    cardBg: '#0D1424',
-    panelBg: '#090F1D',
-    panelBgOpacity: '0.82',
+    cardBgStart: '#0D1322',
+    cardBgEnd: '#111827',
+    panelBg: '#090E1A',
     border: '#1E293B',
-    borderSubtle: '#1E293B',
-    dotColor: '#94A3B8',
-    dotOpacity: '0.13',
-    glowPrimary: '#6366F1',
-    glowPrimaryOp: '0.20',
-    glowSecondary: '#38BDF8',
-    glowSecondaryOp: '0.10',
-    sheenStart: '#818CF8',
-    sheenEnd: '#38BDF8',
-    sheenOp: '0.45',
+    panelBorder: '#1E293B',
     textPrimary: '#F8FAFC',
     textSecondary: '#CBD5E1',
     textMuted: '#94A3B8',
     textDim: '#64748B',
     pillBg: '#162033',
-    pillBorder: '#26354D',
+    pillBorder: '#283650',
     pillText: '#CBD5E1',
-    accentPrimary: '#818CF8',
-    accentSecondary: '#38BDF8',
-    accentNodeFill: '#0F172A',
-    accentHighlight: '#E0F2FE',
-    statusBg: '#0C2536',
-    statusBorder: '#164E63',
-    statusText: '#38BDF8',
-    statusDot: '#38BDF8',
     gridLine: '#1E293B',
     barTrack: '#162033',
     barMuted: '#334155',
-    spyLine: '#475569'
+    spyLine: '#475569',
+    glowOpacity: '0.16',
+    accentLineOp: '0.85'
   },
   light: {
-    bgStart: '#FFFFFF',
-    bgMid: '#F8FAFC',
-    bgEnd: '#F1F5F9',
-    cardBg: '#FFFFFF',
+    cardBgStart: '#FFFFFF',
+    cardBgEnd: '#F8FAFC',
     panelBg: '#F8FAFC',
-    panelBgOpacity: '0.95',
     border: '#E2E8F0',
-    borderSubtle: '#E2E8F0',
-    dotColor: '#64748B',
-    dotOpacity: '0.14',
-    glowPrimary: '#6366F1',
-    glowPrimaryOp: '0.09',
-    glowSecondary: '#0284C7',
-    glowSecondaryOp: '0.06',
-    sheenStart: '#4F46E5',
-    sheenEnd: '#0284C7',
-    sheenOp: '0.50',
+    panelBorder: '#E2E8F0',
     textPrimary: '#0F172A',
     textSecondary: '#334155',
     textMuted: '#475569',
@@ -90,18 +62,32 @@ const THEMES = {
     pillBg: '#F1F5F9',
     pillBorder: '#CBD5E1',
     pillText: '#334155',
-    accentPrimary: '#4F46E5',
-    accentSecondary: '#0284C7',
-    accentNodeFill: '#FFFFFF',
-    accentHighlight: '#0284C7',
-    statusBg: '#E0F2FE',
-    statusBorder: '#BAE6FD',
-    statusText: '#0369A1',
-    statusDot: '#0284C7',
     gridLine: '#E2E8F0',
     barTrack: '#E2E8F0',
     barMuted: '#CBD5E1',
-    spyLine: '#94A3B8'
+    spyLine: '#94A3B8',
+    glowOpacity: '0.09',
+    accentLineOp: '0.90'
+  }
+};
+
+// Harmonized jewel-tone accents drawn directly from the Twilight Horizon banner
+const ACCENTS = {
+  indigoViolet: {
+    dark:  { a: '#818CF8', b: '#C084FC', eyebrow: '#A5B4FC', statusBg: '#1E1B4B', statusBorder: '#4338CA', statusText: '#C7D2FE', dot: '#A78BFA' },
+    light: { a: '#4F46E5', b: '#9333EA', eyebrow: '#4F46E5', statusBg: '#EEF2FF', statusBorder: '#C7D2FE', statusText: '#4338CA', dot: '#6366F1' }
+  },
+  emeraldCyan: {
+    dark:  { a: '#34D399', b: '#38BDF8', eyebrow: '#6EE7B7', statusBg: '#062C2B', statusBorder: '#0F766E', statusText: '#6EE7B7', dot: '#34D399' },
+    light: { a: '#059669', b: '#0284C7', eyebrow: '#059669', statusBg: '#ECFDF5', statusBorder: '#A7F3D0', statusText: '#047857', dot: '#10B981' }
+  },
+  coralAmber: {
+    dark:  { a: '#FB7185', b: '#FBBF24', eyebrow: '#FDA4AF', statusBg: '#3B1320', statusBorder: '#9F1239', statusText: '#FDA4AF', dot: '#FB7185' },
+    light: { a: '#E11D48', b: '#D97706', eyebrow: '#E11D48', statusBg: '#FFF1F2', statusBorder: '#FECDD3', statusText: '#BE123C', dot: '#F43F5E' }
+  },
+  crimsonGold: {
+    dark:  { a: '#F43F5E', b: '#F59E0B', eyebrow: '#FCD34D', statusBg: '#381B0E', statusBorder: '#B45309', statusText: '#FDE68A', dot: '#F59E0B' },
+    light: { a: '#DC2626', b: '#D97706', eyebrow: '#B45309', statusBg: '#FFFBEB', statusBorder: '#FDE68A', statusText: '#B45309', dot: '#D97706' }
   }
 };
 
@@ -113,155 +99,11 @@ function writeSvg(relPath, content) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. HERO BANNER (900 x 272)
+// PROJECT CARD BUILDER (840 x 172 — vibrant harmonized accent per project)
 // ---------------------------------------------------------------------------
-function buildHero(mode) {
+function buildProjectCard({ id, mode, accentKey, eyebrow, title, status, statusWidth, line1, line2, chips, microVisual }) {
   const t = THEMES[mode];
-  const id = `hero-${mode}`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" fill="none" role="img" aria-labelledby="${id}-title ${id}-desc">
-  <title id="${id}-title">Jimmy — Data Science</title>
-  <desc id="${id}-desc">Building practical systems across AI, data and automation. Focused on AI and ML, Agentic Tools, Quantitative Finance, and RPA and Systems.</desc>
-  <style>
-    .pulse-ring {
-      opacity: 0.25;
-      transform-box: fill-box;
-      transform-origin: center;
-    }
-    .status-dot {
-      opacity: 1;
-    }
-    @media (prefers-reduced-motion: no-preference) {
-      .pulse-ring {
-        animation: ringPulse 3.6s ease-in-out infinite;
-      }
-      .status-dot {
-        animation: dotBreath 4s ease-in-out infinite;
-      }
-    }
-    @keyframes ringPulse {
-      0%, 100% { transform: scale(1); opacity: 0.28; }
-      50% { transform: scale(1.42); opacity: 0.08; }
-    }
-    @keyframes dotBreath {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.55; }
-    }
-  </style>
-  <defs>
-    <linearGradient id="${id}-bg" x1="0" y1="0" x2="900" y2="272" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="${t.bgStart}"/>
-      <stop offset="55%" stop-color="${t.bgMid}"/>
-      <stop offset="100%" stop-color="${t.bgEnd}"/>
-    </linearGradient>
-    <radialGradient id="${id}-glow1" cx="79%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="${t.glowPrimary}" stop-opacity="${t.glowPrimaryOp}"/>
-      <stop offset="55%" stop-color="${t.glowSecondary}" stop-opacity="${t.glowSecondaryOp}"/>
-      <stop offset="100%" stop-color="${t.bgMid}" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="${id}-glow2" cx="12%" cy="94%" r="40%">
-      <stop offset="0%" stop-color="${t.glowSecondary}" stop-opacity="${t.glowSecondaryOp}"/>
-      <stop offset="100%" stop-color="${t.bgStart}" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="${id}-sheen" x1="36" y1="0" x2="864" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="${t.sheenStart}" stop-opacity="0"/>
-      <stop offset="35%" stop-color="${t.sheenStart}" stop-opacity="${t.sheenOp}"/>
-      <stop offset="68%" stop-color="${t.sheenEnd}" stop-opacity="${t.sheenOp}"/>
-      <stop offset="100%" stop-color="${t.sheenEnd}" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="${id}-curve" x1="22" y1="156" x2="270" y2="54" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="${t.accentPrimary}"/>
-      <stop offset="65%" stop-color="${t.accentSecondary}"/>
-      <stop offset="100%" stop-color="${t.accentPrimary}"/>
-    </linearGradient>
-    <linearGradient id="${id}-fill" x1="0" y1="54" x2="0" y2="168" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="${t.accentPrimary}" stop-opacity="${mode === 'dark' ? '0.20' : '0.13'}"/>
-      <stop offset="100%" stop-color="${t.accentPrimary}" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="${id}-dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="${t.dotColor}" fill-opacity="${t.dotOpacity}"/>
-    </pattern>
-    <clipPath id="${id}-clip">
-      <rect x="0.5" y="0.5" width="899" height="271" rx="16"/>
-    </clipPath>
-  </defs>
-
-  <g clip-path="url(#${id}-clip)">
-    <rect width="900" height="272" fill="url(#${id}-bg)"/>
-    <rect width="900" height="272" fill="url(#${id}-dots)"/>
-    <rect width="900" height="272" fill="url(#${id}-glow1)"/>
-    <rect width="900" height="272" fill="url(#${id}-glow2)"/>
-    <line x1="36" y1="1" x2="864" y2="1" stroke="url(#${id}-sheen)" stroke-width="1.4"/>
-
-    <!-- Right-hand Systems Signal Map Panel -->
-    <g transform="translate(566, 35)">
-      <rect width="294" height="202" rx="12" fill="${t.panelBg}" fill-opacity="${t.panelBgOpacity}" stroke="${t.border}" stroke-width="1"/>
-      <line x1="0" y1="33" x2="294" y2="33" stroke="${t.borderSubtle}" stroke-width="1"/>
-      <circle class="status-dot" cx="17" cy="16.5" r="3.4" fill="${t.accentSecondary}"/>
-      <text x="29" y="20.5" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="10.5" letter-spacing="0.6">SYSTEMS · SIGNAL MAP</text>
-      <text x="278" y="20.5" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10">SYD</text>
-
-      <!-- Subtle dashed coordinate grid -->
-      <line x1="18" y1="74" x2="276" y2="74" stroke="${t.gridLine}" stroke-width="0.8" stroke-dasharray="2 4"/>
-      <line x1="18" y1="112" x2="276" y2="112" stroke="${t.gridLine}" stroke-width="0.8" stroke-dasharray="2 4"/>
-      <line x1="18" y1="150" x2="276" y2="150" stroke="${t.gridLine}" stroke-width="0.8" stroke-dasharray="2 4"/>
-
-      <!-- Signal trajectory -->
-      <path d="M 22 154 C 60 146, 86 125, 122 121 C 158 117, 178 90, 212 82 C 236 76, 254 64, 270 54 L 270 166 L 22 166 Z" fill="url(#${id}-fill)"/>
-      <path d="M 22 154 C 60 146, 86 125, 122 121 C 158 117, 178 90, 212 82 C 236 76, 254 64, 270 54" stroke="url(#${id}-curve)" stroke-width="2.1" stroke-linecap="round"/>
-
-      <!-- Nodes -->
-      <circle cx="122" cy="121" r="3.6" fill="${t.accentNodeFill}" stroke="${t.accentPrimary}" stroke-width="1.8"/>
-      <circle cx="212" cy="82" r="3.6" fill="${t.accentNodeFill}" stroke="${t.accentSecondary}" stroke-width="1.8"/>
-      <circle class="pulse-ring" cx="270" cy="54" r="7.5" fill="${t.accentSecondary}"/>
-      <circle cx="270" cy="54" r="3.4" fill="${t.accentHighlight}"/>
-
-      <!-- Evenly spaced 3-column footer -->
-      <line x1="0" y1="168" x2="294" y2="168" stroke="${t.borderSubtle}" stroke-width="1"/>
-      <text x="54" y="188" text-anchor="middle" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10" letter-spacing="0.4">AI AGENTS</text>
-      <text x="148" y="188" text-anchor="middle" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10" letter-spacing="0.4">QUANT</text>
-      <text x="240" y="188" text-anchor="middle" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10" letter-spacing="0.4">AUTOMATION</text>
-    </g>
-
-    <!-- Left Editorial Identity -->
-    <g transform="translate(44, 42)">
-      <!-- Eyebrow pill -->
-      <rect x="0" y="0" width="124" height="26" rx="13" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
-      <circle class="status-dot" cx="14" cy="13" r="3.3" fill="${t.accentSecondary}"/>
-      <text x="26" y="17" fill="${t.pillText}" font-family="${FONT_MONO}" font-size="11" letter-spacing="0.7">DATA SCIENCE</text>
-
-      <!-- Display Name -->
-      <text x="0" y="78" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="44" font-weight="700" letter-spacing="-1.2">Jimmy</text>
-      <text x="146" y="75" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="15">@Jimmygodlight</text>
-
-      <!-- Tagline and Subheadline -->
-      <text x="0" y="116" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="18.5" font-weight="600" letter-spacing="-0.2">Building practical systems across AI, data &amp; automation.</text>
-      <text x="0" y="140" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="13.5">Turning statistical reasoning and agentic workflows into verifiable software tools.</text>
-
-      <!-- Core Interest Chips -->
-      <g transform="translate(0, 164)">
-        <rect x="0" y="0" width="84" height="27" rx="6" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="0.9"/>
-        <text x="42" y="17.5" text-anchor="middle" fill="${t.pillText}" font-family="${FONT_MONO}" font-size="11">AI &amp; ML</text>
-
-        <rect x="92" y="0" width="114" height="27" rx="6" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="0.9"/>
-        <text x="149" y="17.5" text-anchor="middle" fill="${t.pillText}" font-family="${FONT_MONO}" font-size="11">Agentic Tools</text>
-
-        <rect x="214" y="0" width="118" height="27" rx="6" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="0.9"/>
-        <text x="273" y="17.5" text-anchor="middle" fill="${t.pillText}" font-family="${FONT_MONO}" font-size="11">Quant Finance</text>
-
-        <rect x="340" y="0" width="118" height="27" rx="6" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="0.9"/>
-        <text x="399" y="17.5" text-anchor="middle" fill="${t.pillText}" font-family="${FONT_MONO}" font-size="11">RPA &amp; Systems</text>
-      </g>
-    </g>
-  </g>
-  <rect x="0.5" y="0.5" width="899" height="271" rx="16" stroke="${t.border}" stroke-width="1"/>
-</svg>`;
-}
-
-// ---------------------------------------------------------------------------
-// 2. PROJECT CARD HELPER (840 x 168 — full-width responsive horizontal card)
-// ---------------------------------------------------------------------------
-function buildProjectCard({ id, mode, eyebrow, title, status, statusWidth, line1, line2, chips, microVisual }) {
-  const t = THEMES[mode];
+  const ac = ACCENTS[accentKey][mode];
   const uid = `${id}-${mode}`;
 
   let chipX = 0;
@@ -275,162 +117,240 @@ function buildProjectCard({ id, mode, eyebrow, title, status, statusWidth, line1
     return el;
   }).join('\n      ');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none" role="img" aria-label="${escXml(title)} — ${escXml(line1)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" fill="none" role="img" aria-label="${escXml(title)} — ${escXml(line1)}">
   <defs>
-    <linearGradient id="${uid}-bg" x1="0" y1="0" x2="840" y2="168" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="${t.cardBg}"/>
-      <stop offset="100%" stop-color="${t.bgMid}"/>
+    <linearGradient id="${uid}-bg" x1="0" y1="0" x2="840" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="${t.cardBgStart}"/>
+      <stop offset="100%" stop-color="${t.cardBgEnd}"/>
     </linearGradient>
-    <linearGradient id="${uid}-accent" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="${t.accentPrimary}" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="${t.accentSecondary}" stop-opacity="0"/>
+    <radialGradient id="${uid}-glow" cx="88%" cy="16%" r="54%">
+      <stop offset="0%" stop-color="${ac.a}" stop-opacity="${t.glowOpacity}"/>
+      <stop offset="55%" stop-color="${ac.b}" stop-opacity="${mode === 'dark' ? '0.07' : '0.04'}"/>
+      <stop offset="100%" stop-color="${t.cardBgEnd}" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="${uid}-topline" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="${ac.a}" stop-opacity="${t.accentLineOp}"/>
+      <stop offset="55%" stop-color="${ac.b}" stop-opacity="${mode === 'dark' ? '0.6' : '0.65'}"/>
+      <stop offset="100%" stop-color="${ac.b}" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="${uid}-rail" x1="0" y1="14" x2="0" y2="158" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="${ac.a}"/>
+      <stop offset="100%" stop-color="${ac.b}"/>
     </linearGradient>
     <clipPath id="${uid}-clip">
-      <rect x="0.5" y="0.5" width="839" height="167" rx="14"/>
+      <rect x="0.5" y="0.5" width="839" height="171" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#${uid}-clip)">
-    <rect width="840" height="168" fill="url(#${uid}-bg)"/>
-    <line x1="20" y1="1" x2="280" y2="1" stroke="url(#${uid}-accent)" stroke-width="1.4"/>
+    <rect width="840" height="172" fill="url(#${uid}-bg)"/>
+    <rect width="840" height="172" fill="url(#${uid}-glow)"/>
+
+    <!-- Vibrant top accent highlight + crisp left accent rail -->
+    <line x1="0" y1="1.2" x2="420" y2="1.2" stroke="url(#${uid}-topline)" stroke-width="2.2"/>
+    <rect x="0" y="16" width="3.2" height="140" rx="1.6" fill="url(#${uid}-rail)"/>
 
     <!-- Left Content Column -->
-    <g transform="translate(28, 24)">
-      <!-- Eyebrow + Status -->
-      <text x="0" y="13" fill="${t.accentPrimary}" font-family="${FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="0.8">${escXml(eyebrow)}</text>
-      <g transform="translate(${516 - statusWidth}, -1)">
-        <rect width="${statusWidth}" height="20" rx="10" fill="${t.statusBg}" stroke="${t.statusBorder}" stroke-width="0.9"/>
-        <circle cx="11" cy="10" r="2.6" fill="${t.statusDot}"/>
-        <text x="20" y="13.5" fill="${t.statusText}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.4">${escXml(status)}</text>
+    <g transform="translate(30, 24)">
+      <text x="0" y="13" fill="${ac.eyebrow}" font-family="${FONT_MONO}" font-size="10.5" font-weight="600" letter-spacing="0.8">${escXml(eyebrow)}</text>
+      <g transform="translate(${512 - statusWidth}, -1)">
+        <rect width="${statusWidth}" height="21" rx="10.5" fill="${ac.statusBg}" stroke="${ac.statusBorder}" stroke-width="0.95"/>
+        <circle cx="11" cy="10.5" r="2.7" fill="${ac.dot}"/>
+        <text x="20" y="14" fill="${ac.statusText}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="0.4">${escXml(status)}</text>
       </g>
 
-      <!-- Project Title -->
-      <text x="0" y="45" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="22" font-weight="700" letter-spacing="-0.4">${escXml(title)}</text>
+      <text x="0" y="46" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="22" font-weight="700" letter-spacing="-0.4">${escXml(title)}</text>
 
-      <!-- Two-line Value Proposition -->
-      <text x="0" y="72" fill="${t.textSecondary}" font-family="${FONT_SANS}" font-size="13.5">${escXml(line1)}</text>
-      <text x="0" y="92" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="13.5">${escXml(line2)}</text>
+      <text x="0" y="74" fill="${t.textSecondary}" font-family="${FONT_SANS}" font-size="13.5">${escXml(line1)}</text>
+      <text x="0" y="94" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="13.5">${escXml(line2)}</text>
 
-      <!-- Verified Stack Chips -->
-      <g transform="translate(0, 108)">
+      <g transform="translate(0, 111)">
       ${chipSvg}
       </g>
     </g>
 
     <!-- Right Micro-Visual Telemetry Box -->
     <g transform="translate(566, 18)">
-      <rect width="252" height="132" rx="10" fill="${t.panelBg}" stroke="${t.borderSubtle}" stroke-width="1"/>
-      ${microVisual(t, uid)}
+      <rect width="252" height="136" rx="10" fill="${t.panelBg}" stroke="${t.panelBorder}" stroke-width="1"/>
+      ${microVisual(t, ac, uid)}
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="839" height="167" rx="14" stroke="${t.border}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="171" rx="14" stroke="${t.border}" stroke-width="1"/>
 </svg>`;
 }
 
-// Micro-visual 1: Git Detective (Ranked Suspect Scoring Bars)
-function microGitDetective(t, uid) {
+// Micro-visual 1: Git Detective (Indigo-Violet Suspect Scoring Bars)
+function microGitDetective(t, ac, uid) {
   return `
       <defs>
-        <linearGradient id="${uid}-bar1" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%" stop-color="${t.accentPrimary}"/>
-          <stop offset="100%" stop-color="${t.accentSecondary}"/>
+        <linearGradient id="${uid}-bar" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="${ac.a}"/>
+          <stop offset="100%" stop-color="${ac.b}"/>
         </linearGradient>
       </defs>
       <text x="14" y="21" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.6">SUSPECT RANKING</text>
-      <text x="238" y="21" text-anchor="end" fill="${t.statusText}" font-family="${FONT_MONO}" font-size="9.5">HIGH CONF</text>
+      <text x="238" y="21" text-anchor="end" fill="${ac.eyebrow}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">HIGH CONF</text>
       <line x1="14" y1="30" x2="238" y2="30" stroke="${t.gridLine}" stroke-width="0.9"/>
 
-      <!-- Row 1 -->
-      <text x="14" y="48" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="10">#1  2422347  refactor</text>
-      <text x="238" y="48" text-anchor="end" fill="${t.accentSecondary}" font-family="${FONT_MONO}" font-size="10" font-weight="600">96.0</text>
-      <rect x="14" y="54" width="224" height="6" rx="3" fill="${t.barTrack}"/>
-      <rect x="14" y="54" width="210" height="6" rx="3" fill="url(#${uid}-bar1)"/>
+      <text x="14" y="49" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="10">#1  2422347  refactor</text>
+      <text x="238" y="49" text-anchor="end" fill="${ac.b}" font-family="${FONT_MONO}" font-size="10" font-weight="700">96.0</text>
+      <rect x="14" y="55" width="224" height="6.5" rx="3.25" fill="${t.barTrack}"/>
+      <rect x="14" y="55" width="210" height="6.5" rx="3.25" fill="url(#${uid}-bar)"/>
 
-      <!-- Row 2 -->
-      <text x="14" y="78" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="10">#2  0de833e  add calc</text>
-      <text x="238" y="78" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10">50.2</text>
-      <rect x="14" y="84" width="224" height="6" rx="3" fill="${t.barTrack}"/>
-      <rect x="14" y="84" width="112" height="6" rx="3" fill="${t.accentPrimary}" fill-opacity="0.55"/>
+      <text x="14" y="80" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="10">#2  0de833e  add calc</text>
+      <text x="238" y="80" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10">50.2</text>
+      <rect x="14" y="86" width="224" height="6.5" rx="3.25" fill="${t.barTrack}"/>
+      <rect x="14" y="86" width="112" height="6.5" rx="3.25" fill="${ac.a}" fill-opacity="0.58"/>
 
-      <!-- Row 3 -->
-      <text x="14" y="108" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10">#3  78d310d  notes</text>
-      <text x="238" y="108" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10">20.0</text>
-      <rect x="14" y="114" width="224" height="6" rx="3" fill="${t.barTrack}"/>
-      <rect x="14" y="114" width="46" height="6" rx="3" fill="${t.barMuted}"/>`;
+      <text x="14" y="111" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10">#3  78d310d  notes</text>
+      <text x="238" y="111" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="10">20.0</text>
+      <rect x="14" y="117" width="224" height="6.5" rx="3.25" fill="${t.barTrack}"/>
+      <rect x="14" y="117" width="46" height="6.5" rx="3.25" fill="${t.barMuted}"/>`;
 }
 
-// Micro-visual 2: StockPulse AI (V4 Equity Curve vs SPY Benchmark)
-function microStockPulse(t, uid) {
+// Micro-visual 2: StockPulse AI (Emerald-Cyan Equity Curve vs SPY)
+function microStockPulse(t, ac, uid) {
   return `
       <defs>
         <linearGradient id="${uid}-eq" x1="16" y1="98" x2="234" y2="44" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="${t.accentPrimary}"/>
-          <stop offset="100%" stop-color="${t.accentSecondary}"/>
+          <stop offset="0%" stop-color="${ac.a}"/>
+          <stop offset="100%" stop-color="${ac.b}"/>
         </linearGradient>
-        <linearGradient id="${uid}-eqfill" x1="0" y1="42" x2="0" y2="104" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="${t.accentSecondary}" stop-opacity="0.18"/>
-          <stop offset="100%" stop-color="${t.accentSecondary}" stop-opacity="0"/>
+        <linearGradient id="${uid}-eqfill" x1="0" y1="44" x2="0" y2="104" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="${ac.a}" stop-opacity="0.24"/>
+          <stop offset="100%" stop-color="${ac.a}" stop-opacity="0"/>
         </linearGradient>
       </defs>
       <text x="14" y="21" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.6">V4 BACKTEST · 502 STOCKS</text>
       <line x1="14" y1="30" x2="238" y2="30" stroke="${t.gridLine}" stroke-width="0.9"/>
 
-      <!-- Horizontal guides -->
       <line x1="16" y1="56" x2="236" y2="56" stroke="${t.gridLine}" stroke-width="0.7" stroke-dasharray="2 3"/>
       <line x1="16" y1="80" x2="236" y2="80" stroke="${t.gridLine}" stroke-width="0.7" stroke-dasharray="2 3"/>
 
-      <!-- SPY dashed baseline -->
       <path d="M 18 96 L 54 90 L 88 94 L 122 82 L 158 72 L 196 60 L 234 49" stroke="${t.spyLine}" stroke-width="1.4" stroke-dasharray="4 3" stroke-linecap="round"/>
 
-      <!-- StockPulse V4 curve -->
-      <path d="M 18 96 L 54 88 L 88 97 L 122 76 L 158 68 L 196 58 L 234 50 L 234 102 L 18 102 Z" fill="url(#${uid}-eqfill)"/>
-      <path d="M 18 96 L 54 88 L 88 97 L 122 76 L 158 68 L 196 58 L 234 50" stroke="url(#${uid}-eq)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="234" cy="50" r="3" fill="${t.accentSecondary}"/>
+      <path d="M 18 96 L 54 88 L 88 97 L 122 76 L 158 68 L 196 58 L 234 50 L 234 103 L 18 103 Z" fill="url(#${uid}-eqfill)"/>
+      <path d="M 18 96 L 54 88 L 88 97 L 122 76 L 158 68 L 196 58 L 234 50" stroke="url(#${uid}-eq)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="234" cy="50" r="3.4" fill="${ac.b}"/>
 
-      <!-- Honest metric caption -->
-      <line x1="14" y1="106" x2="238" y2="106" stroke="${t.gridLine}" stroke-width="0.9"/>
-      <text x="14" y="122" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">V4 +21.94% · SPY +21.97%</text>
-      <text x="238" y="122" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5">NET</text>`;
+      <line x1="14" y1="108" x2="238" y2="108" stroke="${t.gridLine}" stroke-width="0.9"/>
+      <text x="14" y="125" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">V4 +21.94% · SPY +21.97%</text>
+      <text x="238" y="125" text-anchor="end" fill="${ac.a}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">NET</text>`;
 }
 
-// Micro-visual 3: CTN Autonomous Multi-Agent Pipeline
-function microCtnAgent(t) {
+// Micro-visual 3: CramCue (Coral-Amber Deterministic Verification Gate)
+function microCramCue(t, ac, uid) {
   return `
-      <text x="14" y="21" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.6">AUTONOMOUS LOOP</text>
-      <text x="238" y="21" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5">SQLITE WAL</text>
+      <defs>
+        <linearGradient id="${uid}-bar" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="${ac.a}"/>
+          <stop offset="100%" stop-color="${ac.b}"/>
+        </linearGradient>
+      </defs>
+      <text x="14" y="21" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.6">VERIFICATION GATE</text>
+      <text x="238" y="21" text-anchor="end" fill="${ac.b}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">0.44ms p50</text>
       <line x1="14" y1="30" x2="238" y2="30" stroke="${t.gridLine}" stroke-width="0.9"/>
 
-      <!-- 3 connected system nodes -->
-      <rect x="16" y="48" width="60" height="34" rx="6" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
-      <text x="46" y="68" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="9.5">RECON</text>
+      <text x="14" y="49" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="10">Math &amp; Stats Gate</text>
+      <text x="238" y="49" text-anchor="end" fill="${ac.a}" font-family="${FONT_MONO}" font-size="10" font-weight="700">250/250</text>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="${t.barTrack}"/>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="url(#${uid}-bar)"/>
 
-      <line x1="76" y1="65" x2="96" y2="65" stroke="${t.accentPrimary}" stroke-width="1.4"/>
-      <circle cx="93" cy="65" r="2.2" fill="${t.accentPrimary}"/>
+      <text x="14" y="80" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="10">CS Extension Gate</text>
+      <text x="238" y="80" text-anchor="end" fill="${ac.b}" font-family="${FONT_MONO}" font-size="10" font-weight="700">104/104</text>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="${t.barTrack}"/>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="url(#${uid}-bar)" fill-opacity="0.82"/>
 
-      <rect x="96" y="48" width="60" height="34" rx="6" fill="${t.statusBg}" stroke="${t.statusBorder}" stroke-width="1"/>
-      <text x="126" y="68" text-anchor="middle" fill="${t.statusText}" font-family="${FONT_MONO}" font-size="9.5">GUARD</text>
+      <line x1="14" y1="108" x2="238" y2="108" stroke="${t.gridLine}" stroke-width="0.9"/>
+      <text x="14" y="125" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">10 Formats · 0 False Accepts</text>`;
+}
 
-      <line x1="156" y1="65" x2="176" y2="65" stroke="${t.accentSecondary}" stroke-width="1.4"/>
-      <circle cx="173" cy="65" r="2.2" fill="${t.accentSecondary}"/>
+// Micro-visual 4: 60s Chinese History Animator (Crimson-Gold 60s Storyboard Timeline)
+function microHistoryAnimator(t, ac, uid) {
+  return `
+      <defs>
+        <linearGradient id="${uid}-tl" x1="14" y1="0" x2="238" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="${ac.a}"/>
+          <stop offset="100%" stop-color="${ac.b}"/>
+        </linearGradient>
+      </defs>
+      <text x="14" y="21" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.6">EXPLAINER TIMELINE</text>
+      <text x="238" y="21" text-anchor="end" fill="${ac.b}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">00:60</text>
+      <line x1="14" y1="30" x2="238" y2="30" stroke="${t.gridLine}" stroke-width="0.9"/>
 
-      <rect x="176" y="48" width="60" height="34" rx="6" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
-      <text x="206" y="68" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="9.5">AGENT</text>
+      <!-- 3 storyboard scene frames -->
+      <rect x="14" y="42" width="66" height="38" rx="6" fill="${t.pillBg}" stroke="${ac.a}" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="47" y="59" text-anchor="middle" fill="${ac.eyebrow}" font-family="${FONT_MONO}" font-size="8.5" font-weight="600">00–15s</text>
+      <text x="47" y="72" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="9">HOOK</text>
 
-      <!-- Feedback arc -->
-      <path d="M 206 82 L 206 94 L 46 94 L 46 82" stroke="${t.gridLine}" stroke-width="1.1" stroke-dasharray="3 3" fill="none"/>
+      <rect x="93" y="42" width="66" height="38" rx="6" fill="${ac.statusBg}" stroke="${ac.b}" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="126" y="59" text-anchor="middle" fill="${ac.b}" font-family="${FONT_MONO}" font-size="8.5" font-weight="600">15–45s</text>
+      <text x="126" y="72" text-anchor="middle" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="9">STORY</text>
 
-      <!-- Footer -->
-      <line x1="14" y1="106" x2="238" y2="106" stroke="${t.gridLine}" stroke-width="0.9"/>
-      <text x="14" y="122" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">Rate Sync · Safety · Dedup</text>`;
+      <rect x="172" y="42" width="66" height="38" rx="6" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
+      <text x="205" y="59" text-anchor="middle" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="8.5">45–60s</text>
+      <text x="205" y="72" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="9">IMPACT</text>
+
+      <!-- Timeline scrub bar -->
+      <rect x="14" y="92" width="224" height="5" rx="2.5" fill="${t.barTrack}"/>
+      <rect x="14" y="92" width="144" height="5" rx="2.5" fill="url(#${uid}-tl)"/>
+      <circle cx="158" cy="94.5" r="4.2" fill="${ac.b}" stroke="${t.panelBg}" stroke-width="1.5"/>
+
+      <line x1="14" y1="108" x2="238" y2="108" stroke="${t.gridLine}" stroke-width="0.9"/>
+      <text x="14" y="125" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">Script · Storyboard · Motion</text>`;
+}
+
+// ---------------------------------------------------------------------------
+// SLEEK COLORFUL AURORA WAVE FOOTER (900 x 84)
+// ---------------------------------------------------------------------------
+function buildFooter(mode) {
+  const dark = mode === 'dark';
+  const uid = `footer-${mode}`;
+  const bg = dark ? '#0D1322' : '#FFFFFF';
+  const border = dark ? '#1E293B' : '#E2E8F0';
+  const textMain = dark ? '#F8FAFC' : '#0F172A';
+  const textSub = dark ? '#94A3B8' : '#475569';
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86" fill="none" role="img" aria-label="Always open to collaborating on AI tools, quantitative research, and creative software.">
+  <defs>
+    <linearGradient id="${uid}-w1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="35%" stop-color="#A855F7"/>
+      <stop offset="70%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="${uid}-w2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <clipPath id="${uid}-clip">
+      <rect x="0.5" y="0.5" width="899" height="85" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#${uid}-clip)">
+    <rect width="900" height="86" fill="${bg}"/>
+    <!-- Layered luminous horizon waves -->
+    <path d="M 0 58 C 180 34, 340 76, 540 52 C 700 34, 800 62, 900 48 L 900 86 L 0 86 Z" fill="url(#${uid}-w2)" fill-opacity="${dark ? '0.16' : '0.12'}"/>
+    <path d="M 0 68 C 220 46, 420 82, 660 60 C 780 48, 845 64, 900 58 L 900 86 L 0 86 Z" fill="url(#${uid}-w1)" fill-opacity="${dark ? '0.28' : '0.18'}"/>
+    <rect x="0" y="82.5" width="900" height="3.5" fill="url(#${uid}-w1)"/>
+
+    <text x="450" y="34" text-anchor="middle" fill="${textMain}" font-family="${FONT_SANS}" font-size="14" font-weight="600" letter-spacing="-0.1">Thanks for stopping by — let's build something practical.</text>
+    <text x="450" y="54" text-anchor="middle" fill="${textSub}" font-family="${FONT_MONO}" font-size="11">github.com/Jimmygodlight  ·  Sydney, Australia</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="85" rx="14" stroke="${border}" stroke-width="1"/>
+</svg>`;
 }
 
 const PROJECTS = [
   {
     id: 'git-detective',
+    accentKey: 'indigoViolet',
     eyebrow: '01 · AI DEVELOPER TOOL · AGENT SKILL',
     title: 'Git Detective (RCA Engine)',
-    status: 'CI VERIFIED',
-    statusWidth: 94,
+    status: 'OPEN SOURCE · CI',
+    statusWidth: 118,
     line1: 'Deterministic, zero-dependency Python root-cause analysis engine for AI agents.',
     line2: 'Ranks suspect commits from stack traces, git blame & bounded diffs (JSON/MD).',
     chips: ['Python 3.9+', 'Git Blame', 'Claude / Codex Skill', 'GitHub Actions'],
@@ -438,31 +358,45 @@ const PROJECTS = [
   },
   {
     id: 'stockpulse-ai',
+    accentKey: 'emeraldCyan',
     eyebrow: '02 · QUANTITATIVE FINANCE · ML RESEARCH',
     title: 'StockPulse AI',
-    status: 'V4 ACTIVE',
-    statusWidth: 84,
+    status: 'OPEN SOURCE · V4',
+    statusWidth: 118,
     line1: 'Walk-forward US equity ranking & backtesting across 502 stocks and 12 strategies.',
     line2: 'Uses strictly lagged SEC EDGAR filings, cost simulation & optional ADK agents.',
     chips: ['Python', 'pandas', 'scikit-learn', 'SEC EDGAR', 'BigQuery ML'],
     microVisual: microStockPulse
   },
   {
-    id: 'ctn-agent',
-    eyebrow: '03 · AUTONOMOUS MULTI-AGENT SYSTEM',
-    title: 'Capture the Narrative (CTN 2026)',
-    status: 'COMPETITION',
-    statusWidth: 96,
-    line1: '24/7 autonomous multi-agent competition daemon with live telemetry & dashboard.',
-    line2: 'Features a SQLite WAL rate governor, LLM safety filters & Jaccard deduplication.',
-    chips: ['Python', 'SQLite WAL', 'Streamlit', 'LLM Guardrails'],
-    microVisual: microCtnAgent
+    id: 'cramcue',
+    accentKey: 'coralAmber',
+    eyebrow: '03 · EDTECH · DETERMINISTIC VERIFICATION',
+    title: 'CramCue',
+    status: 'BUILDING · PRIVATE',
+    statusWidth: 130,
+    line1: 'Exam-night synthesis & instant error repair powered by a pure TypeScript core.',
+    line2: 'Pluggable STEM verifiers across 10 formats, zero code eval & model escalation.',
+    chips: ['TypeScript', 'Vitest', 'Compute Engine', 'SymPy', 'Gemini API'],
+    microVisual: microCramCue
+  },
+  {
+    id: 'chinese-history-animator',
+    accentKey: 'crimsonGold',
+    eyebrow: '04 · CREATIVE AI · VISUAL STORYTELLING',
+    title: '60s Chinese History Animator',
+    status: 'IN PROGRESS',
+    statusWidth: 98,
+    line1: 'Automated creator turning Chinese history topics into 60-second animated explainers.',
+    line2: 'Combines structured narrative scripting, visual storyboarding & motion generation.',
+    chips: ['AI Scripting', 'Storyboarding', 'Automated Animation', '60s Explainers'],
+    microVisual: microHistoryAnimator
   }
 ];
 
 for (const mode of ['dark', 'light']) {
-  writeSvg(`assets/banners/hero-${mode}.svg`, buildHero(mode));
   for (const proj of PROJECTS) {
     writeSvg(`assets/projects/${proj.id}-${mode}.svg`, buildProjectCard({ ...proj, mode }));
   }
+  writeSvg(`assets/banners/footer-${mode}.svg`, buildFooter(mode));
 }

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" fill="none" role="img" aria-label="CramCue — Exam-night synthesis &amp; instant error repair powered by a pure TypeScript core.">
+  <defs>
+    <linearGradient id="cramcue-light-bg" x1="0" y1="0" x2="840" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="cramcue-light-glow" cx="88%" cy="16%" r="54%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cramcue-light-topline" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.90"/>
+      <stop offset="55%" stop-color="#D97706" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cramcue-light-rail" x1="0" y1="14" x2="0" y2="158" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <clipPath id="cramcue-light-clip">
+      <rect x="0.5" y="0.5" width="839" height="171" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cramcue-light-clip)">
+    <rect width="840" height="172" fill="url(#cramcue-light-bg)"/>
+    <rect width="840" height="172" fill="url(#cramcue-light-glow)"/>
+
+    <!-- Vibrant top accent highlight + crisp left accent rail -->
+    <line x1="0" y1="1.2" x2="420" y2="1.2" stroke="url(#cramcue-light-topline)" stroke-width="2.2"/>
+    <rect x="0" y="16" width="3.2" height="140" rx="1.6" fill="url(#cramcue-light-rail)"/>
+
+    <!-- Left Content Column -->
+    <g transform="translate(30, 24)">
+      <text x="0" y="13" fill="#E11D48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">03 · EDTECH · DETERMINISTIC VERIFICATION</text>
+      <g transform="translate(382, -1)">
+        <rect width="130" height="21" rx="10.5" fill="#FFF1F2" stroke="#FECDD3" stroke-width="0.95"/>
+        <circle cx="11" cy="10.5" r="2.7" fill="#F43F5E"/>
+        <text x="20" y="14" fill="#BE123C" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">BUILDING · PRIVATE</text>
+      </g>
+
+      <text x="0" y="46" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">CramCue</text>
+
+      <text x="0" y="74" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Exam-night synthesis &amp; instant error repair powered by a pure TypeScript core.</text>
+      <text x="0" y="94" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Pluggable STEM verifiers across 10 formats, zero code eval &amp; model escalation.</text>
+
+      <g transform="translate(0, 111)">
+      <g transform="translate(0, 0)">
+        <rect width="92" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="46.0" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">TypeScript</text>
+      </g>
+      <g transform="translate(100, 0)">
+        <rect width="63" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="31.6" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Vitest</text>
+      </g>
+      <g transform="translate(171, 0)">
+        <rect width="121" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="60.4" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Compute Engine</text>
+      </g>
+      <g transform="translate(300, 0)">
+        <rect width="58" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="29.0" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">SymPy</text>
+      </g>
+      <g transform="translate(366, 0)">
+        <rect width="92" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="46.0" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Gemini API</text>
+      </g>
+      </g>
+    </g>
+
+    <!-- Right Micro-Visual Telemetry Box -->
+    <g transform="translate(566, 18)">
+      <rect width="252" height="136" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      
+      <defs>
+        <linearGradient id="cramcue-light-bar" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#E11D48"/>
+          <stop offset="100%" stop-color="#D97706"/>
+        </linearGradient>
+      </defs>
+      <text x="14" y="21" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.6">VERIFICATION GATE</text>
+      <text x="238" y="21" text-anchor="end" fill="#D97706" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">0.44ms p50</text>
+      <line x1="14" y1="30" x2="238" y2="30" stroke="#E2E8F0" stroke-width="0.9"/>
+
+      <text x="14" y="49" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">Math &amp; Stats Gate</text>
+      <text x="238" y="49" text-anchor="end" fill="#E11D48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700">250/250</text>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="#E2E8F0"/>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="url(#cramcue-light-bar)"/>
+
+      <text x="14" y="80" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">CS Extension Gate</text>
+      <text x="238" y="80" text-anchor="end" fill="#D97706" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700">104/104</text>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="#E2E8F0"/>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="url(#cramcue-light-bar)" fill-opacity="0.82"/>
+
+      <line x1="14" y1="108" x2="238" y2="108" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="14" y="125" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">10 Formats · 0 False Accepts</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="171" rx="14" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

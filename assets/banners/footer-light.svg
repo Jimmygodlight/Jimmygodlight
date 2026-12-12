@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86" fill="none" role="img" aria-label="Always open to collaborating on AI tools, quantitative research, and creative software.">
+  <defs>
+    <linearGradient id="footer-light-w1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="35%" stop-color="#A855F7"/>
+      <stop offset="70%" stop-color="#F43F5E"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="footer-light-w2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <clipPath id="footer-light-clip">
+      <rect x="0.5" y="0.5" width="899" height="85" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footer-light-clip)">
+    <rect width="900" height="86" fill="#FFFFFF"/>
+    <!-- Layered luminous horizon waves -->
+    <path d="M 0 58 C 180 34, 340 76, 540 52 C 700 34, 800 62, 900 48 L 900 86 L 0 86 Z" fill="url(#footer-light-w2)" fill-opacity="0.12"/>
+    <path d="M 0 68 C 220 46, 420 82, 660 60 C 780 48, 845 64, 900 58 L 900 86 L 0 86 Z" fill="url(#footer-light-w1)" fill-opacity="0.18"/>
+    <rect x="0" y="82.5" width="900" height="3.5" fill="url(#footer-light-w1)"/>
+
+    <text x="450" y="34" text-anchor="middle" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="-0.1">Thanks for stopping by — let's build something practical.</text>
+    <text x="450" y="54" text-anchor="middle" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11">github.com/Jimmygodlight  ·  Sydney, Australia</text>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="85" rx="14" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

@@ -18,10 +18,10 @@ const USERNAME = process.env.GITHUB_USERNAME || 'Jimmygodlight';
 const FONT_SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif";
 const FONT_MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace";
 
-// Restrained monochromatic / cobalt-cyan-slate palette (no rainbow badges)
+// Harmonized Aurora Horizon jewel-tone palette (Indigo, Cyan, Violet, Coral, Amber)
 const PALETTE = {
-  dark: ['#6366F1', '#38BDF8', '#818CF8', '#64748B', '#334155'],
-  light: ['#4F46E5', '#0284C7', '#6366F1', '#64748B', '#94A3B8']
+  dark: ['#818CF8', '#38BDF8', '#C084FC', '#FB7185', '#FBBF24'],
+  light: ['#4F46E5', '#0284C7', '#9333EA', '#E11D48', '#D97706']
 };
 
 const THEMES = {
