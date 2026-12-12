@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none" role="img" aria-label="Git Detective (RCA Engine) — Deterministic, zero-dependency Python root-cause analysis engine for AI agents.">
+  <defs>
+    <linearGradient id="git-detective-light-bg" x1="0" y1="0" x2="840" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="git-detective-light-accent" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="git-detective-light-clip">
+      <rect x="0.5" y="0.5" width="839" height="167" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#git-detective-light-clip)">
+    <rect width="840" height="168" fill="url(#git-detective-light-bg)"/>
+    <line x1="20" y1="1" x2="280" y2="1" stroke="url(#git-detective-light-accent)" stroke-width="1.4"/>
+
+    <!-- Left Content Column -->
+    <g transform="translate(28, 24)">
+      <!-- Eyebrow + Status -->
+      <text x="0" y="13" fill="#4F46E5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">01 · AI DEVELOPER TOOL · AGENT SKILL</text>
+      <g transform="translate(422, -1)">
+        <rect width="94" height="20" rx="10" fill="#E0F2FE" stroke="#BAE6FD" stroke-width="0.9"/>
+        <circle cx="11" cy="10" r="2.6" fill="#0284C7"/>
+        <text x="20" y="13.5" fill="#0369A1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.4">CI VERIFIED</text>
+      </g>
+
+      <!-- Project Title -->
+      <text x="0" y="45" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Git Detective (RCA Engine)</text>
+
+      <!-- Two-line Value Proposition -->
+      <text x="0" y="72" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Deterministic, zero-dependency Python root-cause analysis engine for AI agents.</text>
+      <text x="0" y="92" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Ranks suspect commits from stack traces, git blame &amp; bounded diffs (JSON/MD).</text>
+
+      <!-- Verified Stack Chips -->
+      <g transform="translate(0, 108)">
+      <g transform="translate(0, 0)">
+        <rect width="99" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="49.6" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Python 3.9+</text>
+      </g>
+      <g transform="translate(107, 0)">
+        <rect width="85" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="42.4" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Git Blame</text>
+      </g>
+      <g transform="translate(200, 0)">
+        <rect width="164" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="82.0" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Claude / Codex Skill</text>
+      </g>
+      <g transform="translate(372, 0)">
+        <rect width="121" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="60.4" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">GitHub Actions</text>
+      </g>
+      </g>
+    </g>
+
+    <!-- Right Micro-Visual Telemetry Box -->
+    <g transform="translate(566, 18)">
+      <rect width="252" height="132" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      
+      <defs>
+        <linearGradient id="git-detective-light-bar1" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#4F46E5"/>
+          <stop offset="100%" stop-color="#0284C7"/>
+        </linearGradient>
+      </defs>
+      <text x="14" y="21" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.6">SUSPECT RANKING</text>
+      <text x="238" y="21" text-anchor="end" fill="#0369A1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">HIGH CONF</text>
+      <line x1="14" y1="30" x2="238" y2="30" stroke="#E2E8F0" stroke-width="0.9"/>
+
+      <!-- Row 1 -->
+      <text x="14" y="48" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">#1  2422347  refactor</text>
+      <text x="238" y="48" text-anchor="end" fill="#0284C7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600">96.0</text>
+      <rect x="14" y="54" width="224" height="6" rx="3" fill="#E2E8F0"/>
+      <rect x="14" y="54" width="210" height="6" rx="3" fill="url(#git-detective-light-bar1)"/>
+
+      <!-- Row 2 -->
+      <text x="14" y="78" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">#2  0de833e  add calc</text>
+      <text x="238" y="78" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">50.2</text>
+      <rect x="14" y="84" width="224" height="6" rx="3" fill="#E2E8F0"/>
+      <rect x="14" y="84" width="112" height="6" rx="3" fill="#4F46E5" fill-opacity="0.55"/>
+
+      <!-- Row 3 -->
+      <text x="14" y="108" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">#3  78d310d  notes</text>
+      <text x="238" y="108" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">20.0</text>
+      <rect x="14" y="114" width="224" height="6" rx="3" fill="#E2E8F0"/>
+      <rect x="14" y="114" width="46" height="6" rx="3" fill="#CBD5E1"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="167" rx="14" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

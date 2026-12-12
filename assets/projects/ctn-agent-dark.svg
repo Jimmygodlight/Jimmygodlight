@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" fill="none" role="img" aria-label="Capture the Narrative (CTN 2026) — 24/7 autonomous multi-agent competition daemon with live telemetry &amp; dashboard.">
+  <defs>
+    <linearGradient id="ctn-agent-dark-bg" x1="0" y1="0" x2="840" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1424"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="ctn-agent-dark-accent" x1="0" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="ctn-agent-dark-clip">
+      <rect x="0.5" y="0.5" width="839" height="167" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ctn-agent-dark-clip)">
+    <rect width="840" height="168" fill="url(#ctn-agent-dark-bg)"/>
+    <line x1="20" y1="1" x2="280" y2="1" stroke="url(#ctn-agent-dark-accent)" stroke-width="1.4"/>
+
+    <!-- Left Content Column -->
+    <g transform="translate(28, 24)">
+      <!-- Eyebrow + Status -->
+      <text x="0" y="13" fill="#818CF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">03 · AUTONOMOUS MULTI-AGENT SYSTEM</text>
+      <g transform="translate(420, -1)">
+        <rect width="96" height="20" rx="10" fill="#0C2536" stroke="#164E63" stroke-width="0.9"/>
+        <circle cx="11" cy="10" r="2.6" fill="#38BDF8"/>
+        <text x="20" y="13.5" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.4">COMPETITION</text>
+      </g>
+
+      <!-- Project Title -->
+      <text x="0" y="45" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Capture the Narrative (CTN 2026)</text>
+
+      <!-- Two-line Value Proposition -->
+      <text x="0" y="72" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">24/7 autonomous multi-agent competition daemon with live telemetry &amp; dashboard.</text>
+      <text x="0" y="92" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Features a SQLite WAL rate governor, LLM safety filters &amp; Jaccard deduplication.</text>
+
+      <!-- Verified Stack Chips -->
+      <g transform="translate(0, 108)">
+      <g transform="translate(0, 0)">
+        <rect width="63" height="23" rx="5" fill="#162033" stroke="#26354D" stroke-width="0.9"/>
+        <text x="31.6" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Python</text>
+      </g>
+      <g transform="translate(71, 0)">
+        <rect width="92" height="23" rx="5" fill="#162033" stroke="#26354D" stroke-width="0.9"/>
+        <text x="46.0" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">SQLite WAL</text>
+      </g>
+      <g transform="translate(171, 0)">
+        <rect width="85" height="23" rx="5" fill="#162033" stroke="#26354D" stroke-width="0.9"/>
+        <text x="42.4" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Streamlit</text>
+      </g>
+      <g transform="translate(264, 0)">
+        <rect width="121" height="23" rx="5" fill="#162033" stroke="#26354D" stroke-width="0.9"/>
+        <text x="60.4" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">LLM Guardrails</text>
+      </g>
+      </g>
+    </g>
+
+    <!-- Right Micro-Visual Telemetry Box -->
+    <g transform="translate(566, 18)">
+      <rect width="252" height="132" rx="10" fill="#090F1D" stroke="#1E293B" stroke-width="1"/>
+      
+      <text x="14" y="21" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.6">AUTONOMOUS LOOP</text>
+      <text x="238" y="21" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">SQLITE WAL</text>
+      <line x1="14" y1="30" x2="238" y2="30" stroke="#1E293B" stroke-width="0.9"/>
+
+      <!-- 3 connected system nodes -->
+      <rect x="16" y="48" width="60" height="34" rx="6" fill="#162033" stroke="#26354D" stroke-width="1"/>
+      <text x="46" y="68" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">RECON</text>
+
+      <line x1="76" y1="65" x2="96" y2="65" stroke="#818CF8" stroke-width="1.4"/>
+      <circle cx="93" cy="65" r="2.2" fill="#818CF8"/>
+
+      <rect x="96" y="48" width="60" height="34" rx="6" fill="#0C2536" stroke="#164E63" stroke-width="1"/>
+      <text x="126" y="68" text-anchor="middle" fill="#38BDF8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">GUARD</text>
+
+      <line x1="156" y1="65" x2="176" y2="65" stroke="#38BDF8" stroke-width="1.4"/>
+      <circle cx="173" cy="65" r="2.2" fill="#38BDF8"/>
+
+      <rect x="176" y="48" width="60" height="34" rx="6" fill="#162033" stroke="#26354D" stroke-width="1"/>
+      <text x="206" y="68" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">AGENT</text>
+
+      <!-- Feedback arc -->
+      <path d="M 206 82 L 206 94 L 46 94 L 46 82" stroke="#1E293B" stroke-width="1.1" stroke-dasharray="3 3" fill="none"/>
+
+      <!-- Footer -->
+      <line x1="14" y1="106" x2="238" y2="106" stroke="#1E293B" stroke-width="0.9"/>
+      <text x="14" y="122" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Rate Sync · Safety · Dedup</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="167" rx="14" stroke="#1E293B" stroke-width="1"/>
+</svg>
