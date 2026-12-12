@@ -119,7 +119,7 @@ function buildHero(mode) {
   const t = THEMES[mode];
   const id = `hero-${mode}`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" fill="none" role="img" aria-labelledby="${id}-title ${id}-desc">
-  <title id="${id}-title">Jimmy — Data Science and Decisions at UNSW Sydney</title>
+  <title id="${id}-title">Jimmy — Data Science</title>
   <desc id="${id}-desc">Building practical systems across AI, data and automation. Focused on AI and ML, Agentic Tools, Quantitative Finance, and RPA and Systems.</desc>
   <style>
     .pulse-ring {
@@ -225,9 +225,9 @@ function buildHero(mode) {
     <!-- Left Editorial Identity -->
     <g transform="translate(44, 42)">
       <!-- Eyebrow pill -->
-      <rect x="0" y="0" width="318" height="26" rx="13" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
+      <rect x="0" y="0" width="124" height="26" rx="13" fill="${t.pillBg}" stroke="${t.pillBorder}" stroke-width="1"/>
       <circle class="status-dot" cx="14" cy="13" r="3.3" fill="${t.accentSecondary}"/>
-      <text x="26" y="17" fill="${t.pillText}" font-family="${FONT_MONO}" font-size="11" letter-spacing="0.65">UNSW SYDNEY · DATA SCIENCE &amp; DECISIONS</text>
+      <text x="26" y="17" fill="${t.pillText}" font-family="${FONT_MONO}" font-size="11" letter-spacing="0.7">DATA SCIENCE</text>
 
       <!-- Display Name -->
       <text x="0" y="78" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="44" font-weight="700" letter-spacing="-1.2">Jimmy</text>

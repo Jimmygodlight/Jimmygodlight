@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/banners/hero-light.svg" />
-    <img alt="Jimmy — Data Science and Decisions at UNSW Sydney. Building practical systems across AI, data and automation." src="assets/banners/hero-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banners/hero-light.svg?v=2" />
+    <img alt="Jimmy — Data Science. Building practical systems across AI, data and automation." src="assets/banners/hero-light.svg?v=2" width="100%" />
   </picture>
 </div>
 
@@ -10,7 +10,7 @@
 
 ## About
 
-I am a **Data Science and Decisions** student at **UNSW Sydney** focused on turning complex analytical and engineering problems into reliable, practical software. Most of my work sits at the intersection of **applied AI**, **statistical modelling**, **quantitative research**, and **developer automation**—with a bias toward deterministic verification, transparent baselines, and tools that actually hold up under real constraints.
+I work in **Data Science**, focused on turning complex analytical and engineering problems into reliable, practical software. Most of my work sits at the intersection of **applied AI**, **statistical modelling**, **quantitative research**, and **developer automation**—with a bias toward deterministic verification, transparent baselines, and tools that actually hold up under real constraints.
 
 Right now I am focused on building evidence-driven tooling for AI coding agents, evaluating quantitative equity strategies on lagged financial data, and designing resilient autonomous workflows. Always glad to collaborate on open-source utilities, applied ML experiments, or early-stage technical products.
 
