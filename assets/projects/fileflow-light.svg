@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" fill="none" role="img" aria-label="FileFlow — Local-first batch document organiser &amp; Python automation runner with human review.">
+  <defs>
+    <linearGradient id="fileflow-light-bg" x1="0" y1="0" x2="840" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <radialGradient id="fileflow-light-glow" cx="88%" cy="16%" r="54%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fileflow-light-topline" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.90"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fileflow-light-rail" x1="0" y1="14" x2="0" y2="158" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <clipPath id="fileflow-light-clip">
+      <rect x="0.5" y="0.5" width="839" height="171" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fileflow-light-clip)">
+    <rect width="840" height="172" fill="url(#fileflow-light-bg)"/>
+    <rect width="840" height="172" fill="url(#fileflow-light-glow)"/>
+
+    <!-- Vibrant top accent highlight + crisp left accent rail -->
+    <line x1="0" y1="1.2" x2="420" y2="1.2" stroke="url(#fileflow-light-topline)" stroke-width="2.2"/>
+    <rect x="0" y="16" width="3.2" height="140" rx="1.6" fill="url(#fileflow-light-rail)"/>
+
+    <!-- Left Content Column -->
+    <g transform="translate(30, 24)">
+      <text x="0" y="13" fill="#0284C7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">04 · DOCUMENT AUTOMATION · LOCAL-FIRST RPA</text>
+      <g transform="translate(364, -1)">
+        <rect width="148" height="21" rx="10.5" fill="#F0F9FF" stroke="#BAE6FD" stroke-width="0.95"/>
+        <circle cx="11" cy="10.5" r="2.7" fill="#0284C7"/>
+        <text x="20" y="14" fill="#0369A1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">BENCHMARKED · PRIVATE</text>
+      </g>
+
+      <text x="0" y="46" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">FileFlow</text>
+
+      <text x="0" y="74" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Local-first batch document organiser &amp; Python automation runner with human review.</text>
+      <text x="0" y="94" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Inspects PDF/DOCX/XLSX/PPTX + offline OCR with SHA-256 dedup &amp; undoable ZIPs.</text>
+
+      <g transform="translate(0, 111)">
+      <g transform="translate(0, 0)">
+        <rect width="106" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="53.2" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Python 3.11+</text>
+      </g>
+      <g transform="translate(114, 0)">
+        <rect width="92" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="46.0" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">JavaScript</text>
+      </g>
+      <g transform="translate(214, 0)">
+        <rect width="85" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="42.4" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">IndexedDB</text>
+      </g>
+      <g transform="translate(307, 0)">
+        <rect width="114" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="56.8" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Tesseract OCR</text>
+      </g>
+      <g transform="translate(429, 0)">
+        <rect width="92" height="23" rx="5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="0.9"/>
+        <text x="46.0" y="15" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Playwright</text>
+      </g>
+      </g>
+    </g>
+
+    <!-- Right Micro-Visual Telemetry Box -->
+    <g transform="translate(566, 18)">
+      <rect width="252" height="136" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      
+      <defs>
+        <linearGradient id="fileflow-light-bar" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#0284C7"/>
+          <stop offset="100%" stop-color="#4F46E5"/>
+        </linearGradient>
+      </defs>
+      <text x="14" y="21" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.6">HOLDOUT · 230 FILES</text>
+      <text x="238" y="21" text-anchor="end" fill="#0284C7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">96.09%</text>
+      <line x1="14" y1="30" x2="238" y2="30" stroke="#E2E8F0" stroke-width="0.9"/>
+
+      <text x="14" y="49" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Dest Precision</text>
+      <text x="238" y="49" text-anchor="end" fill="#0284C7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700">153/153 · 100%</text>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="#E2E8F0"/>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="url(#fileflow-light-bar)"/>
+
+      <text x="14" y="80" fill="#0F172A" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Ambiguous Review</text>
+      <text x="238" y="80" text-anchor="end" fill="#4F46E5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700">54/54 · 100%</text>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="#E2E8F0"/>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="url(#fileflow-light-bar)" fill-opacity="0.80"/>
+
+      <line x1="14" y1="108" x2="238" y2="108" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="14" y="125" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">SHA-256 · Offline OCR · ZIP</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="171" rx="14" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

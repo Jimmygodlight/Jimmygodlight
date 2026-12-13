@@ -3,6 +3,8 @@
  * using the "Aurora Horizon" design system:
  *   - assets/projects/git-detective-{dark,light}.svg
  *   - assets/projects/stockpulse-ai-{dark,light}.svg
+ *   - assets/projects/keepmore-{dark,light}.svg
+ *   - assets/projects/fileflow-{dark,light}.svg
  *   - assets/projects/cramcue-{dark,light}.svg
  *   - assets/projects/chinese-history-animator-{dark,light}.svg
  *   - assets/banners/footer-{dark,light}.svg
@@ -71,7 +73,7 @@ const THEMES = {
   }
 };
 
-// Harmonized jewel-tone accents drawn directly from the Twilight Horizon banner
+// Harmonized jewel-tone accents drawn from the Twilight Horizon banner
 const ACCENTS = {
   indigoViolet: {
     dark:  { a: '#818CF8', b: '#C084FC', eyebrow: '#A5B4FC', statusBg: '#1E1B4B', statusBorder: '#4338CA', statusText: '#C7D2FE', dot: '#A78BFA' },
@@ -80,6 +82,14 @@ const ACCENTS = {
   emeraldCyan: {
     dark:  { a: '#34D399', b: '#38BDF8', eyebrow: '#6EE7B7', statusBg: '#062C2B', statusBorder: '#0F766E', statusText: '#6EE7B7', dot: '#34D399' },
     light: { a: '#059669', b: '#0284C7', eyebrow: '#059669', statusBg: '#ECFDF5', statusBorder: '#A7F3D0', statusText: '#047857', dot: '#10B981' }
+  },
+  tealMint: {
+    dark:  { a: '#2DD4BF', b: '#34D399', eyebrow: '#5EEAD4', statusBg: '#042F2E', statusBorder: '#0F766E', statusText: '#99F6E4', dot: '#2DD4BF' },
+    light: { a: '#0F7B6C', b: '#059669', eyebrow: '#0F7B6C', statusBg: '#F0FDFA', statusBorder: '#99F6E4', statusText: '#0F766E', dot: '#14B8A6' }
+  },
+  skyIndigo: {
+    dark:  { a: '#38BDF8', b: '#818CF8', eyebrow: '#7DD3FC', statusBg: '#0C253A', statusBorder: '#0369A1', statusText: '#BAE6FD', dot: '#38BDF8' },
+    light: { a: '#0284C7', b: '#4F46E5', eyebrow: '#0284C7', statusBg: '#F0F9FF', statusBorder: '#BAE6FD', statusText: '#0369A1', dot: '#0284C7' }
   },
   coralAmber: {
     dark:  { a: '#FB7185', b: '#FBBF24', eyebrow: '#FDA4AF', statusBg: '#3B1320', statusBorder: '#9F1239', statusText: '#FDA4AF', dot: '#FB7185' },
@@ -238,7 +248,65 @@ function microStockPulse(t, ac, uid) {
       <text x="238" y="125" text-anchor="end" fill="${ac.a}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">NET</text>`;
 }
 
-// Micro-visual 3: CramCue (Coral-Amber Deterministic Verification Gate)
+// Micro-visual 3: KeepMore (Teal Interactive Tax & Runway Sliders)
+function microKeepMore(t, ac, uid) {
+  return `
+      <defs>
+        <linearGradient id="${uid}-sl" x1="14" y1="0" x2="238" y2="0" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="${ac.a}"/>
+          <stop offset="100%" stop-color="${ac.b}"/>
+        </linearGradient>
+      </defs>
+      <text x="14" y="21" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.6">AU TAX &amp; RUNWAY</text>
+      <text x="238" y="21" text-anchor="end" fill="${ac.eyebrow}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">FY 26-27</text>
+      <line x1="14" y1="30" x2="238" y2="30" stroke="${t.gridLine}" stroke-width="0.9"/>
+
+      <!-- Interactive slider 1 -->
+      <text x="14" y="48" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="9.5">Take-Home &amp; Brackets</text>
+      <text x="238" y="48" text-anchor="end" fill="${ac.a}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">LIVE</text>
+      <rect x="14" y="55" width="224" height="5" rx="2.5" fill="${t.barTrack}"/>
+      <rect x="14" y="55" width="162" height="5" rx="2.5" fill="url(#${uid}-sl)"/>
+      <circle cx="176" cy="57.5" r="4.2" fill="${ac.b}" stroke="${t.panelBg}" stroke-width="1.5"/>
+
+      <!-- Interactive slider 2 -->
+      <text x="14" y="79" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="9.5">Super Cap &amp; Lean Runway</text>
+      <text x="238" y="79" text-anchor="end" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5">36 MO</text>
+      <rect x="14" y="86" width="224" height="5" rx="2.5" fill="${t.barTrack}"/>
+      <rect x="14" y="86" width="124" height="5" rx="2.5" fill="${ac.a}" fill-opacity="0.72"/>
+      <circle cx="138" cy="88.5" r="4.2" fill="${ac.a}" stroke="${t.panelBg}" stroke-width="1.5"/>
+
+      <line x1="14" y1="108" x2="238" y2="108" stroke="${t.gridLine}" stroke-width="0.9"/>
+      <text x="14" y="125" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">Zero Backend · WCAG AA</text>`;
+}
+
+// Micro-visual 4: FileFlow (Sky-Indigo Held-out Document Classification Benchmark)
+function microFileFlow(t, ac, uid) {
+  return `
+      <defs>
+        <linearGradient id="${uid}-bar" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="${ac.a}"/>
+          <stop offset="100%" stop-color="${ac.b}"/>
+        </linearGradient>
+      </defs>
+      <text x="14" y="21" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="9.5" letter-spacing="0.6">HOLDOUT · 230 FILES</text>
+      <text x="238" y="21" text-anchor="end" fill="${ac.eyebrow}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">96.09%</text>
+      <line x1="14" y1="30" x2="238" y2="30" stroke="${t.gridLine}" stroke-width="0.9"/>
+
+      <text x="14" y="49" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="9.5">Dest Precision</text>
+      <text x="238" y="49" text-anchor="end" fill="${ac.a}" font-family="${FONT_MONO}" font-size="9.5" font-weight="700">153/153 · 100%</text>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="${t.barTrack}"/>
+      <rect x="14" y="55" width="224" height="6" rx="3" fill="url(#${uid}-bar)"/>
+
+      <text x="14" y="80" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="9.5">Ambiguous Review</text>
+      <text x="238" y="80" text-anchor="end" fill="${ac.b}" font-family="${FONT_MONO}" font-size="9.5" font-weight="700">54/54 · 100%</text>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="${t.barTrack}"/>
+      <rect x="14" y="86" width="224" height="6" rx="3" fill="url(#${uid}-bar)" fill-opacity="0.80"/>
+
+      <line x1="14" y1="108" x2="238" y2="108" stroke="${t.gridLine}" stroke-width="0.9"/>
+      <text x="14" y="125" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">SHA-256 · Offline OCR · ZIP</text>`;
+}
+
+// Micro-visual 5: CramCue (Coral-Amber Deterministic Verification Gate)
 function microCramCue(t, ac, uid) {
   return `
       <defs>
@@ -265,7 +333,7 @@ function microCramCue(t, ac, uid) {
       <text x="14" y="125" fill="${t.textMuted}" font-family="${FONT_MONO}" font-size="9.5">10 Formats · 0 False Accepts</text>`;
 }
 
-// Micro-visual 4: 60s Chinese History Animator (Crimson-Gold 60s Storyboard Timeline)
+// Micro-visual 6: 60s Chinese History Animator (Crimson-Gold 60s Storyboard Timeline)
 function microHistoryAnimator(t, ac, uid) {
   return `
       <defs>
@@ -278,7 +346,6 @@ function microHistoryAnimator(t, ac, uid) {
       <text x="238" y="21" text-anchor="end" fill="${ac.b}" font-family="${FONT_MONO}" font-size="9.5" font-weight="600">00:60</text>
       <line x1="14" y1="30" x2="238" y2="30" stroke="${t.gridLine}" stroke-width="0.9"/>
 
-      <!-- 3 storyboard scene frames -->
       <rect x="14" y="42" width="66" height="38" rx="6" fill="${t.pillBg}" stroke="${ac.a}" stroke-opacity="0.6" stroke-width="1"/>
       <text x="47" y="59" text-anchor="middle" fill="${ac.eyebrow}" font-family="${FONT_MONO}" font-size="8.5" font-weight="600">00–15s</text>
       <text x="47" y="72" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="9">HOOK</text>
@@ -291,7 +358,6 @@ function microHistoryAnimator(t, ac, uid) {
       <text x="205" y="59" text-anchor="middle" fill="${t.textDim}" font-family="${FONT_MONO}" font-size="8.5">45–60s</text>
       <text x="205" y="72" text-anchor="middle" fill="${t.textSecondary}" font-family="${FONT_MONO}" font-size="9">IMPACT</text>
 
-      <!-- Timeline scrub bar -->
       <rect x="14" y="92" width="224" height="5" rx="2.5" fill="${t.barTrack}"/>
       <rect x="14" y="92" width="144" height="5" rx="2.5" fill="url(#${uid}-tl)"/>
       <circle cx="158" cy="94.5" r="4.2" fill="${ac.b}" stroke="${t.panelBg}" stroke-width="1.5"/>
@@ -301,7 +367,7 @@ function microHistoryAnimator(t, ac, uid) {
 }
 
 // ---------------------------------------------------------------------------
-// SLEEK COLORFUL AURORA WAVE FOOTER (900 x 84)
+// SLEEK COLORFUL AURORA WAVE FOOTER (900 x 86)
 // ---------------------------------------------------------------------------
 function buildFooter(mode) {
   const dark = mode === 'dark';
@@ -331,7 +397,6 @@ function buildFooter(mode) {
 
   <g clip-path="url(#${uid}-clip)">
     <rect width="900" height="86" fill="${bg}"/>
-    <!-- Layered luminous horizon waves -->
     <path d="M 0 58 C 180 34, 340 76, 540 52 C 700 34, 800 62, 900 48 L 900 86 L 0 86 Z" fill="url(#${uid}-w2)" fill-opacity="${dark ? '0.16' : '0.12'}"/>
     <path d="M 0 68 C 220 46, 420 82, 660 60 C 780 48, 845 64, 900 58 L 900 86 L 0 86 Z" fill="url(#${uid}-w1)" fill-opacity="${dark ? '0.28' : '0.18'}"/>
     <rect x="0" y="82.5" width="900" height="3.5" fill="url(#${uid}-w1)"/>
@@ -364,14 +429,38 @@ const PROJECTS = [
     status: 'OPEN SOURCE · V4',
     statusWidth: 118,
     line1: 'Walk-forward US equity ranking & backtesting across 502 stocks and 12 strategies.',
-    line2: 'Uses strictly lagged SEC EDGAR filings, cost simulation & optional ADK agents.',
+    line2: 'Uses point-in-time SEC EDGAR filings, cost simulation & optional ADK agents.',
     chips: ['Python', 'pandas', 'scikit-learn', 'SEC EDGAR', 'BigQuery ML'],
     microVisual: microStockPulse
   },
   {
+    id: 'keepmore',
+    accentKey: 'tealMint',
+    eyebrow: '03 · PERSONAL FINANCE · LOCAL-FIRST WEB APP',
+    title: 'KeepMore',
+    status: 'LIVE DEMO · MIT',
+    statusWidth: 116,
+    line1: 'Local-first Australian budget, runway & FY 2026–27 tax modelling dashboard.',
+    line2: 'Offline React 18 bundle, live sliders, CI unit tests & weekly RSS news sync.',
+    chips: ['React 18', 'JavaScript', 'HTML / CSS', 'GitHub Pages', 'CI Tests'],
+    microVisual: microKeepMore
+  },
+  {
+    id: 'fileflow',
+    accentKey: 'skyIndigo',
+    eyebrow: '04 · DOCUMENT AUTOMATION · LOCAL-FIRST RPA',
+    title: 'FileFlow',
+    status: 'BENCHMARKED · PRIVATE',
+    statusWidth: 148,
+    line1: 'Local-first batch document organiser & Python automation runner with human review.',
+    line2: 'Inspects PDF/DOCX/XLSX/PPTX + offline OCR with SHA-256 dedup & undoable ZIPs.',
+    chips: ['Python 3.11+', 'JavaScript', 'IndexedDB', 'Tesseract OCR', 'Playwright'],
+    microVisual: microFileFlow
+  },
+  {
     id: 'cramcue',
     accentKey: 'coralAmber',
-    eyebrow: '03 · EDTECH · DETERMINISTIC VERIFICATION',
+    eyebrow: '05 · EDTECH · DETERMINISTIC VERIFICATION',
     title: 'CramCue',
     status: 'BUILDING · PRIVATE',
     statusWidth: 130,
@@ -383,7 +472,7 @@ const PROJECTS = [
   {
     id: 'chinese-history-animator',
     accentKey: 'crimsonGold',
-    eyebrow: '04 · CREATIVE AI · VISUAL STORYTELLING',
+    eyebrow: '06 · CREATIVE AI · VISUAL STORYTELLING',
     title: '60s Chinese History Animator',
     status: 'IN PROGRESS',
     statusWidth: 98,

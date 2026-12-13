@@ -33,7 +33,7 @@
 
     <!-- Left Content Column -->
     <g transform="translate(30, 24)">
-      <text x="0" y="13" fill="#FDA4AF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">03 · EDTECH · DETERMINISTIC VERIFICATION</text>
+      <text x="0" y="13" fill="#FDA4AF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">05 · EDTECH · DETERMINISTIC VERIFICATION</text>
       <g transform="translate(382, -1)">
         <rect width="130" height="21" rx="10.5" fill="#3B1320" stroke="#9F1239" stroke-width="0.95"/>
         <circle cx="11" cy="10.5" r="2.7" fill="#FB7185"/>

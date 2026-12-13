@@ -33,7 +33,7 @@
 
     <!-- Left Content Column -->
     <g transform="translate(30, 24)">
-      <text x="0" y="13" fill="#B45309" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">04 · CREATIVE AI · VISUAL STORYTELLING</text>
+      <text x="0" y="13" fill="#B45309" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">06 · CREATIVE AI · VISUAL STORYTELLING</text>
       <g transform="translate(414, -1)">
         <rect width="98" height="21" rx="10.5" fill="#FFFBEB" stroke="#FDE68A" stroke-width="0.95"/>
         <circle cx="11" cy="10.5" r="2.7" fill="#D97706"/>
@@ -79,7 +79,6 @@
       <text x="238" y="21" text-anchor="end" fill="#D97706" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">00:60</text>
       <line x1="14" y1="30" x2="238" y2="30" stroke="#E2E8F0" stroke-width="0.9"/>
 
-      <!-- 3 storyboard scene frames -->
       <rect x="14" y="42" width="66" height="38" rx="6" fill="#F1F5F9" stroke="#DC2626" stroke-opacity="0.6" stroke-width="1"/>
       <text x="47" y="59" text-anchor="middle" fill="#B45309" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="600">00–15s</text>
       <text x="47" y="72" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9">HOOK</text>
@@ -92,7 +91,6 @@
       <text x="205" y="59" text-anchor="middle" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5">45–60s</text>
       <text x="205" y="72" text-anchor="middle" fill="#334155" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9">IMPACT</text>
 
-      <!-- Timeline scrub bar -->
       <rect x="14" y="92" width="224" height="5" rx="2.5" fill="#E2E8F0"/>
       <rect x="14" y="92" width="144" height="5" rx="2.5" fill="url(#chinese-history-animator-light-tl)"/>
       <circle cx="158" cy="94.5" r="4.2" fill="#D97706" stroke="#F8FAFC" stroke-width="1.5"/>
