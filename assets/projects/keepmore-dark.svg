@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" fill="none" role="img" aria-label="KeepMore — Local-first Australian budget, runway &amp; FY 2026–27 tax modelling dashboard.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" fill="none" role="img" aria-label="KeepMore — Local-first Australian budget, runway &amp; FY 2026–27 tax modelling dashboard.">
   <defs>
-    <linearGradient id="keepmore-dark-bg" x1="0" y1="0" x2="840" y2="172" gradientUnits="userSpaceOnUse">
+    <linearGradient id="keepmore-dark-bg" x1="0" y1="0" x2="840" y2="164" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1322"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
@@ -9,69 +9,69 @@
       <stop offset="55%" stop-color="#34D399" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#111827" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="keepmore-dark-topline" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.85"/>
+    <linearGradient id="keepmore-dark-topline" x1="0" y1="0" x2="430" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.88"/>
       <stop offset="55%" stop-color="#34D399" stop-opacity="0.6"/>
       <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="keepmore-dark-rail" x1="0" y1="14" x2="0" y2="158" gradientUnits="userSpaceOnUse">
+    <linearGradient id="keepmore-dark-rail" x1="0" y1="14" x2="0" y2="150" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2DD4BF"/>
       <stop offset="100%" stop-color="#34D399"/>
     </linearGradient>
     <clipPath id="keepmore-dark-clip">
-      <rect x="0.5" y="0.5" width="839" height="171" rx="14"/>
+      <rect x="0.5" y="0.5" width="839" height="163" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#keepmore-dark-clip)">
-    <rect width="840" height="172" fill="url(#keepmore-dark-bg)"/>
-    <rect width="840" height="172" fill="url(#keepmore-dark-glow)"/>
+    <rect width="840" height="164" fill="url(#keepmore-dark-bg)"/>
+    <rect width="840" height="164" fill="url(#keepmore-dark-glow)"/>
 
     <!-- Vibrant top accent highlight + crisp left accent rail -->
-    <line x1="0" y1="1.2" x2="420" y2="1.2" stroke="url(#keepmore-dark-topline)" stroke-width="2.2"/>
-    <rect x="0" y="16" width="3.2" height="140" rx="1.6" fill="url(#keepmore-dark-rail)"/>
+    <line x1="0" y1="1.2" x2="430" y2="1.2" stroke="url(#keepmore-dark-topline)" stroke-width="2.2"/>
+    <rect x="0" y="15" width="3.2" height="134" rx="1.6" fill="url(#keepmore-dark-rail)"/>
 
     <!-- Left Content Column -->
-    <g transform="translate(30, 24)">
-      <text x="0" y="13" fill="#5EEAD4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">03 · PERSONAL FINANCE · LOCAL-FIRST WEB APP</text>
-      <g transform="translate(396, -1)">
-        <rect width="116" height="21" rx="10.5" fill="#042F2E" stroke="#0F766E" stroke-width="0.95"/>
+    <g transform="translate(30, 21)">
+      <text x="0" y="12" fill="#5EEAD4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="0.8">03 · PERSONAL FINANCE · LOCAL-FIRST WEB APP</text>
+      <g transform="translate(390, -2)">
+        <rect width="124" height="21" rx="10.5" fill="#042F2E" stroke="#0F766E" stroke-width="0.95"/>
         <circle cx="11" cy="10.5" r="2.7" fill="#2DD4BF"/>
-        <text x="20" y="14" fill="#99F6E4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">LIVE DEMO · MIT</text>
+        <text x="20" y="14" fill="#99F6E4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.3" font-weight="600" letter-spacing="0.4">LIVE DEMO · MIT ↗</text>
       </g>
 
-      <text x="0" y="46" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">KeepMore</text>
+      <text x="0" y="43" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="700" letter-spacing="-0.4">KeepMore</text>
 
-      <text x="0" y="74" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Local-first Australian budget, runway &amp; FY 2026–27 tax modelling dashboard.</text>
-      <text x="0" y="94" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Offline React 18 bundle, live sliders, CI unit tests &amp; weekly RSS news sync.</text>
+      <text x="0" y="70" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.2">Local-first Australian budget, runway &amp; FY 2026–27 tax modelling dashboard.</text>
+      <text x="0" y="89" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.2">Offline React 18 bundle, live sliders, CI unit tests &amp; weekly RSS news refresh.</text>
 
-      <g transform="translate(0, 111)">
+      <g transform="translate(0, 106)">
       <g transform="translate(0, 0)">
-        <rect width="78" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="38.8" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">React 18</text>
+        <rect width="74" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="37.0" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">React 18</text>
       </g>
-      <g transform="translate(86, 0)">
-        <rect width="92" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="46.0" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">JavaScript</text>
+      <g transform="translate(81, 0)">
+        <rect width="88" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="44.0" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">JavaScript</text>
       </g>
-      <g transform="translate(186, 0)">
-        <rect width="92" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="46.0" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">HTML / CSS</text>
+      <g transform="translate(176, 0)">
+        <rect width="88" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="44.0" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">HTML / CSS</text>
       </g>
-      <g transform="translate(286, 0)">
-        <rect width="106" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="53.2" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">GitHub Pages</text>
+      <g transform="translate(271, 0)">
+        <rect width="102" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="51.0" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">GitHub Pages</text>
       </g>
-      <g transform="translate(400, 0)">
-        <rect width="78" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="38.8" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">CI Tests</text>
+      <g transform="translate(380, 0)">
+        <rect width="74" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="37.0" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">CI Tests</text>
       </g>
       </g>
     </g>
 
     <!-- Right Micro-Visual Telemetry Box -->
-    <g transform="translate(566, 18)">
-      <rect width="252" height="136" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1"/>
+    <g transform="translate(566, 16)">
+      <rect width="252" height="132" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1"/>
       
       <defs>
         <linearGradient id="keepmore-dark-sl" x1="14" y1="0" x2="238" y2="0" gradientUnits="userSpaceOnUse">
@@ -79,27 +79,25 @@
           <stop offset="100%" stop-color="#34D399"/>
         </linearGradient>
       </defs>
-      <text x="14" y="21" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.6">AU TAX &amp; RUNWAY</text>
-      <text x="238" y="21" text-anchor="end" fill="#5EEAD4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">FY 26-27</text>
-      <line x1="14" y1="30" x2="238" y2="30" stroke="#1E293B" stroke-width="0.9"/>
+      <text x="14" y="20" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" letter-spacing="0.5">AU TAX &amp; RUNWAY</text>
+      <text x="238" y="20" text-anchor="end" fill="#5EEAD4" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600">FY 26-27</text>
+      <line x1="14" y1="29" x2="238" y2="29" stroke="#1E293B" stroke-width="0.9"/>
 
-      <!-- Interactive slider 1 -->
-      <text x="14" y="48" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Take-Home &amp; Brackets</text>
-      <text x="238" y="48" text-anchor="end" fill="#2DD4BF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">LIVE</text>
-      <rect x="14" y="55" width="224" height="5" rx="2.5" fill="#162033"/>
-      <rect x="14" y="55" width="162" height="5" rx="2.5" fill="url(#keepmore-dark-sl)"/>
-      <circle cx="176" cy="57.5" r="4.2" fill="#34D399" stroke="#090E1A" stroke-width="1.5"/>
+      <text x="14" y="46" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Take-Home &amp; Brackets</text>
+      <text x="238" y="46" text-anchor="end" fill="#2DD4BF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">LIVE</text>
+      <rect x="14" y="53" width="224" height="5" rx="2.5" fill="#162033"/>
+      <rect x="14" y="53" width="162" height="5" rx="2.5" fill="url(#keepmore-dark-sl)"/>
+      <circle cx="176" cy="55.5" r="4.1" fill="#34D399" stroke="#090E1A" stroke-width="1.5"/>
 
-      <!-- Interactive slider 2 -->
-      <text x="14" y="79" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Super Cap &amp; Lean Runway</text>
-      <text x="238" y="79" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">36 MO</text>
-      <rect x="14" y="86" width="224" height="5" rx="2.5" fill="#162033"/>
-      <rect x="14" y="86" width="124" height="5" rx="2.5" fill="#2DD4BF" fill-opacity="0.72"/>
-      <circle cx="138" cy="88.5" r="4.2" fill="#2DD4BF" stroke="#090E1A" stroke-width="1.5"/>
+      <text x="14" y="76" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Super Cap &amp; Lean Runway</text>
+      <text x="238" y="76" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">36 MO</text>
+      <rect x="14" y="83" width="224" height="5" rx="2.5" fill="#162033"/>
+      <rect x="14" y="83" width="124" height="5" rx="2.5" fill="#2DD4BF" fill-opacity="0.72"/>
+      <circle cx="138" cy="85.5" r="4.1" fill="#2DD4BF" stroke="#090E1A" stroke-width="1.5"/>
 
-      <line x1="14" y1="108" x2="238" y2="108" stroke="#1E293B" stroke-width="0.9"/>
-      <text x="14" y="125" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5">Zero Backend · WCAG AA</text>
+      <line x1="14" y1="104" x2="238" y2="104" stroke="#1E293B" stroke-width="0.9"/>
+      <text x="14" y="120" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2">Zero Backend · WCAG AA</text>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="839" height="171" rx="14" stroke="#1E293B" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="163" rx="14" stroke="#1E293B" stroke-width="1"/>
 </svg>

@@ -165,13 +165,20 @@ function renderCard(mode, metrics) {
       </g>`;
   }).join('\n      ');
 
-  const kbStr = `${Math.round(totalBytes / 1024)} KB`;
+  const totalKb = Math.round(totalBytes / 1024);
+  const sizeStr = totalKb >= 1024 ? `${(totalKb / 1024).toFixed(1)} MB` : `${totalKb} KB`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="178" viewBox="0 0 840 178" fill="none" role="img" aria-label="Original Public Codebase Composition — ${metrics.repoCount} active original repositories, ${kbStr} source code">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="178" viewBox="0 0 840 178" fill="none" role="img" aria-label="Original Public Codebase Composition — ${metrics.repoCount} active original repositories, ${sizeStr} source code">
   <defs>
     <linearGradient id="${uid}-bg" x1="0" y1="0" x2="840" y2="178" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="${t.bg}"/>
       <stop offset="100%" stop-color="${t.bgEnd}"/>
+    </linearGradient>
+    <linearGradient id="${uid}-top" x1="0" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="${colors[0]}" stop-opacity="0.85"/>
+      <stop offset="35%" stop-color="${colors[1]}" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="${colors[2]}" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="${colors[3]}" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="${uid}-barclip">
       <rect x="28" y="68" width="${barWidth}" height="10" rx="5"/>
@@ -183,6 +190,7 @@ function renderCard(mode, metrics) {
 
   <g clip-path="url(#${uid}-clip)">
     <rect width="840" height="178" fill="url(#${uid}-bg)"/>
+    <line x1="0" y1="1.2" x2="840" y2="1.2" stroke="url(#${uid}-top)" stroke-width="2"/>
 
     <!-- Header -->
     <text x="28" y="34" fill="${t.textPrimary}" font-family="${FONT_SANS}" font-size="15.5" font-weight="600" letter-spacing="-0.2">Original Public Codebase Composition</text>
@@ -203,8 +211,8 @@ function renderCard(mode, metrics) {
     <text x="28" y="157" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="11" font-weight="600">${metrics.repoCount}</text>
     <text x="42" y="157" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="11.5">Original Public Systems</text>
 
-    <text x="218" y="157" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="11" font-weight="600">${kbStr}</text>
-    <text x="266" y="157" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="11.5">Verified Source Code</text>
+    <text x="218" y="157" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="11" font-weight="600">${sizeStr}</text>
+    <text x="268" y="157" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="11.5">Verified Source Code</text>
 
     <text x="428" y="157" fill="${t.textPrimary}" font-family="${FONT_MONO}" font-size="11" font-weight="600">Linux &amp; macOS</text>
     <text x="524" y="157" fill="${t.textMuted}" font-family="${FONT_SANS}" font-size="11.5">GitHub Actions CI</text>

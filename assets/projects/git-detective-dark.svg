@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" fill="none" role="img" aria-label="Git Detective (RCA Engine) — Deterministic, zero-dependency Python root-cause analysis engine for AI agents.">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="164" viewBox="0 0 840 164" fill="none" role="img" aria-label="Git Detective (RCA Engine) — Deterministic, zero-dependency Python root-cause analysis engine for AI agents.">
   <defs>
-    <linearGradient id="git-detective-dark-bg" x1="0" y1="0" x2="840" y2="172" gradientUnits="userSpaceOnUse">
+    <linearGradient id="git-detective-dark-bg" x1="0" y1="0" x2="840" y2="164" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1322"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
@@ -9,65 +9,65 @@
       <stop offset="55%" stop-color="#C084FC" stop-opacity="0.07"/>
       <stop offset="100%" stop-color="#111827" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="git-detective-dark-topline" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.85"/>
+    <linearGradient id="git-detective-dark-topline" x1="0" y1="0" x2="430" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.88"/>
       <stop offset="55%" stop-color="#C084FC" stop-opacity="0.6"/>
       <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="git-detective-dark-rail" x1="0" y1="14" x2="0" y2="158" gradientUnits="userSpaceOnUse">
+    <linearGradient id="git-detective-dark-rail" x1="0" y1="14" x2="0" y2="150" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#818CF8"/>
       <stop offset="100%" stop-color="#C084FC"/>
     </linearGradient>
     <clipPath id="git-detective-dark-clip">
-      <rect x="0.5" y="0.5" width="839" height="171" rx="14"/>
+      <rect x="0.5" y="0.5" width="839" height="163" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#git-detective-dark-clip)">
-    <rect width="840" height="172" fill="url(#git-detective-dark-bg)"/>
-    <rect width="840" height="172" fill="url(#git-detective-dark-glow)"/>
+    <rect width="840" height="164" fill="url(#git-detective-dark-bg)"/>
+    <rect width="840" height="164" fill="url(#git-detective-dark-glow)"/>
 
     <!-- Vibrant top accent highlight + crisp left accent rail -->
-    <line x1="0" y1="1.2" x2="420" y2="1.2" stroke="url(#git-detective-dark-topline)" stroke-width="2.2"/>
-    <rect x="0" y="16" width="3.2" height="140" rx="1.6" fill="url(#git-detective-dark-rail)"/>
+    <line x1="0" y1="1.2" x2="430" y2="1.2" stroke="url(#git-detective-dark-topline)" stroke-width="2.2"/>
+    <rect x="0" y="15" width="3.2" height="134" rx="1.6" fill="url(#git-detective-dark-rail)"/>
 
     <!-- Left Content Column -->
-    <g transform="translate(30, 24)">
-      <text x="0" y="13" fill="#A5B4FC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">01 · AI DEVELOPER TOOL · AGENT SKILL</text>
-      <g transform="translate(394, -1)">
-        <rect width="118" height="21" rx="10.5" fill="#1E1B4B" stroke="#4338CA" stroke-width="0.95"/>
+    <g transform="translate(30, 21)">
+      <text x="0" y="12" fill="#A5B4FC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="0.8">06 · AI DEVELOPER TOOL · AGENT SKILL</text>
+      <g transform="translate(368, -2)">
+        <rect width="146" height="21" rx="10.5" fill="#1E1B4B" stroke="#4338CA" stroke-width="0.95"/>
         <circle cx="11" cy="10.5" r="2.7" fill="#A78BFA"/>
-        <text x="20" y="14" fill="#C7D2FE" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="0.4">OPEN SOURCE · CI</text>
+        <text x="20" y="14" fill="#C7D2FE" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.3" font-weight="600" letter-spacing="0.4">AGENT SKILL · PRIVATE</text>
       </g>
 
-      <text x="0" y="46" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Git Detective (RCA Engine)</text>
+      <text x="0" y="43" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="700" letter-spacing="-0.4">Git Detective (RCA Engine)</text>
 
-      <text x="0" y="74" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Deterministic, zero-dependency Python root-cause analysis engine for AI agents.</text>
-      <text x="0" y="94" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5">Ranks suspect commits from stack traces, git blame &amp; bounded diffs (JSON/MD).</text>
+      <text x="0" y="70" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.2">Deterministic, zero-dependency Python root-cause analysis engine for AI agents.</text>
+      <text x="0" y="89" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif" font-size="13.2">Ranks suspect commits from stack traces, git blame &amp; diffs (Claude / Codex).</text>
 
-      <g transform="translate(0, 111)">
+      <g transform="translate(0, 106)">
       <g transform="translate(0, 0)">
-        <rect width="99" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="49.6" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Python 3.9+</text>
+        <rect width="95" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="47.5" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">Python 3.9+</text>
       </g>
-      <g transform="translate(107, 0)">
-        <rect width="85" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="42.4" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Git Blame</text>
+      <g transform="translate(102, 0)">
+        <rect width="81" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="40.5" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">Git Blame</text>
       </g>
-      <g transform="translate(200, 0)">
-        <rect width="164" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="82.0" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">Claude / Codex Skill</text>
+      <g transform="translate(190, 0)">
+        <rect width="158" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="79.0" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">Claude / Codex Skill</text>
       </g>
-      <g transform="translate(372, 0)">
-        <rect width="121" height="23" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
-        <text x="60.4" y="15" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5">GitHub Actions</text>
+      <g transform="translate(355, 0)">
+        <rect width="116" height="22" rx="5" fill="#162033" stroke="#283650" stroke-width="0.9"/>
+        <text x="58.0" y="14.5" text-anchor="middle" fill="#CBD5E1" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2">GitHub Actions</text>
       </g>
       </g>
     </g>
 
     <!-- Right Micro-Visual Telemetry Box -->
-    <g transform="translate(566, 18)">
-      <rect width="252" height="136" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1"/>
+    <g transform="translate(566, 16)">
+      <rect width="252" height="132" rx="10" fill="#090E1A" stroke="#1E293B" stroke-width="1"/>
       
       <defs>
         <linearGradient id="git-detective-dark-bar" x1="0" y1="0" x2="1" y2="0">
@@ -75,25 +75,25 @@
           <stop offset="100%" stop-color="#C084FC"/>
         </linearGradient>
       </defs>
-      <text x="14" y="21" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="0.6">SUSPECT RANKING</text>
-      <text x="238" y="21" text-anchor="end" fill="#A5B4FC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600">HIGH CONF</text>
-      <line x1="14" y1="30" x2="238" y2="30" stroke="#1E293B" stroke-width="0.9"/>
+      <text x="14" y="20" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" letter-spacing="0.5">SUSPECT RANKING</text>
+      <text x="238" y="20" text-anchor="end" fill="#A5B4FC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="600">HIGH CONF</text>
+      <line x1="14" y1="29" x2="238" y2="29" stroke="#1E293B" stroke-width="0.9"/>
 
-      <text x="14" y="49" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">#1  2422347  refactor</text>
-      <text x="238" y="49" text-anchor="end" fill="#C084FC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700">96.0</text>
-      <rect x="14" y="55" width="224" height="6.5" rx="3.25" fill="#162033"/>
-      <rect x="14" y="55" width="210" height="6.5" rx="3.25" fill="url(#git-detective-dark-bar)"/>
+      <text x="14" y="47" fill="#F8FAFC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8">#1  2422347  refactor</text>
+      <text x="238" y="47" text-anchor="end" fill="#C084FC" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="700">96.0</text>
+      <rect x="14" y="53" width="224" height="6" rx="3" fill="#162033"/>
+      <rect x="14" y="53" width="210" height="6" rx="3" fill="url(#git-detective-dark-bar)"/>
 
-      <text x="14" y="80" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">#2  0de833e  add calc</text>
-      <text x="238" y="80" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">50.2</text>
-      <rect x="14" y="86" width="224" height="6.5" rx="3.25" fill="#162033"/>
-      <rect x="14" y="86" width="112" height="6.5" rx="3.25" fill="#818CF8" fill-opacity="0.58"/>
+      <text x="14" y="77" fill="#94A3B8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8">#2  0de833e  add calc</text>
+      <text x="238" y="77" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8">50.2</text>
+      <rect x="14" y="83" width="224" height="6" rx="3" fill="#162033"/>
+      <rect x="14" y="83" width="112" height="6" rx="3" fill="#818CF8" fill-opacity="0.58"/>
 
-      <text x="14" y="111" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">#3  78d310d  notes</text>
-      <text x="238" y="111" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">20.0</text>
-      <rect x="14" y="117" width="224" height="6.5" rx="3.25" fill="#162033"/>
-      <rect x="14" y="117" width="46" height="6.5" rx="3.25" fill="#334155"/>
+      <text x="14" y="107" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8">#3  78d310d  notes</text>
+      <text x="238" y="107" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8">20.0</text>
+      <rect x="14" y="113" width="224" height="6" rx="3" fill="#162033"/>
+      <rect x="14" y="113" width="46" height="6" rx="3" fill="#334155"/>
     </g>
   </g>
-  <rect x="0.5" y="0.5" width="839" height="171" rx="14" stroke="#1E293B" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="163" rx="14" stroke="#1E293B" stroke-width="1"/>
 </svg>
